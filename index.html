@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pé de Café | Cafeteria em Balneário Camboriú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#1e120b;--lar:#e8602a;--amb:#f2a71e;--cre:#fbf0dc;--cre2:#f3e2c3}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Bricolage Grotesque',sans-serif;background:var(--cre);color:var(--esp);font-size:17px;line-height:1.5;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bagel Fat One',sans-serif;font-weight:400;line-height:1.02}
+.w{padding:0 22px;max-width:1100px;margin:0 auto}
+.btn{display:inline-block;background:var(--amb);color:var(--esp);font-weight:800;padding:16px 26px;border-radius:14px;text-decoration:none;font-size:17px}
+.btn.l{background:var(--lar);color:#fff}
+.tag{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+/* topo */
+.top{background:var(--esp);color:var(--cre)}
+.top .foto{aspect-ratio:4/5;overflow:hidden}
+.top .foto img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 22px 44px}
+.top .tag{color:var(--amb)}
+.top h1{font-size:clamp(54px,17vw,120px);margin:12px 0 16px;color:#fff}
+.top h1 em{font-style:normal;color:var(--amb)}
+.top p{max-width:34ch;color:#ead9bd;margin-bottom:26px;font-size:19px}
+.top .bt{display:flex;flex-wrap:wrap;gap:12px}
+/* nota */
+.nota{background:var(--lar);color:#fff;padding:34px 22px;text-align:center}
+.nota b{font-family:'Bagel Fat One';font-weight:400;font-size:84px;line-height:1;display:block}
+.nota span{font-weight:600;font-size:18px}
+/* frase */
+.frase{padding:90px 22px;text-align:center;max-width:820px;margin:0 auto}
+.frase p{font-family:'Bagel Fat One';font-size:clamp(34px,9vw,60px);line-height:1.08}
+/* vitrine */
+.vit{background:var(--cre2);padding:70px 0 80px}
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2,.duo h2{font-size:clamp(40px,11vw,76px);margin:10px 0 26px}
+.vit .tag{color:#a8380c}
+.it{margin-bottom:46px}
+.it .pic{border-radius:22px;overflow:hidden;aspect-ratio:4/5}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:38px;margin:18px 0 6px}
+.it p{max-width:40ch;margin-bottom:16px}
+.it a.btn{font-size:16px;padding:13px 20px}
+/* duo */
+.duo{background:var(--esp);color:var(--cre);padding:80px 0}
+.duo .tag{color:var(--amb)}
+.duo h2{color:#fff}
+.duo .g{display:grid;gap:14px}
+.duo figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1/1}
+.duo figure img{width:100%;height:100%;object-fit:cover}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:50px 18px 16px;background:linear-gradient(transparent,rgba(30,18,11,.85));color:#fff;font-weight:800;font-size:19px}
+.duo p.s{margin-top:22px;color:#ead9bd;max-width:44ch}
+/* casa */
+.casa{padding:80px 0}
+.casa .tag{color:#a8380c}
+.casa .pic{border-radius:22px;overflow:hidden;aspect-ratio:3/4;margin-bottom:24px}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa ul{list-style:none;padding:0;display:grid;gap:12px;margin:20px 0}
+.casa li{background:#fff;border-radius:14px;padding:16px 18px;font-weight:600;border-left:8px solid var(--amb)}
+/* galeria */
+.gal{background:var(--lar);color:#fff;padding:80px 0}
+.gal .tag{color:var(--esp)}
+.gal .g{display:grid;gap:14px}
+.gal .pic{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.gal .pic.t{aspect-ratio:4/5}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+/* dep */
+.dep{padding:80px 0}
+.dep .tag{color:#a8380c}
+.dep blockquote{background:#fff;border-radius:20px;padding:26px 22px;margin-bottom:16px;font-size:18px}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:800;font-size:15px;color:var(--lar)}
+/* pedido */
+.ped{background:var(--esp);color:var(--cre);padding:80px 0}
+.ped .tag{color:var(--amb)}
+.ped h2{color:#fff}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin:0 0 20px}
+.ped legend{font-weight:800;margin-bottom:12px;font-size:20px}
+.ped label{display:block}
+.ped fieldset label{background:#2e1d13;border:2px solid #4a3224;border-radius:14px;padding:16px 18px;font-weight:600;cursor:pointer}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--amb);border-color:var(--amb);color:var(--esp)}
+.ped label:has(:focus-visible){outline:3px solid #fff}
+.ped input[type=checkbox]{margin-right:12px;accent-color:var(--lar);width:20px;height:20px;vertical-align:-4px}
+.ped input[type=text]{width:100%;margin:8px 0 18px;padding:15px;border-radius:12px;border:0;font:inherit}
+.ped [data-msg]{background:#2e1d13;border-radius:14px;padding:16px;margin-bottom:18px;color:#ead9bd}
+/* duvidas */
+.duv{padding:80px 0}
+.duv .tag{color:#a8380c}
+details{border-bottom:2px solid var(--esp);padding:20px 0}
+summary{font-weight:800;font-size:20px;cursor:pointer}
+details p{margin-top:10px;max-width:50ch}
+/* horario */
+.hor{background:var(--amb);padding:80px 0 60px}
+.hor ul{list-style:none;padding:0;margin:0 0 22px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px solid rgba(30,18,11,.25);font-weight:600}
+.hor li b{font-weight:800}
+.hor address{font-style:normal;font-weight:800;font-size:20px;margin-bottom:18px}
+footer{background:var(--esp);color:#ead9bd;padding:34px 22px 110px;text-align:center;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:800px){
+.top{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}.top .foto{aspect-ratio:auto;order:2;height:100%}.top .tx{align-self:center;padding:60px}
+.top h1{font-size:clamp(70px,8vw,130px)}
+.vit .l,.duo .g{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.duo .g{grid-template-columns:repeat(3,1fr)}
+.gal .g{grid-template-columns:repeat(2,1fr)}
+.casa .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.casa .pic{margin:0}
+.fixo{display:none}}
+</style></head><body>
+<header class="top">
+ <div class="foto"><img src="img/gelado.jpg" alt="Café gelado com gelo em copo canelado" width="843" height="1200" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="tag" data-abre="0">Cafeteria em Balneário Camboriú</span>
+  <h1 data-abre="1">Pé de <em>Café</em></h1>
+  <p data-abre="2">Café bem feito, cookie quentinho e waffle pra dividir. Feito com carinho na 3ª Avenida.</p>
+  <div class="bt" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="#pedido">Monte seu pedido</a>
+   <a class="btn l" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+ </div>
+</header>
+<section class="nota"><b>4,9</b><span>nota no Google, com 213 avaliações</span></section>
+<section class="frase"><p data-palavras>Café feito com carinho, pra tomar com calma ou levar na correria.</p></section>
+
+<section class="vit"><div class="w"><span class="tag">A vitrine</span><h2>O que tem pra pedir</h2>
+<div class="l">
+ <div class="it" data-entra="sobe"><div class="pic"><img src="img/gelado.jpg" alt="Café gelado" width="843" height="1200" loading="lazy" style="object-position:50% 40%"></div><h3>Café gelado</h3><p>Pra quem quer café sem esquentar a cabeça: gelo, copo canelado e muito sabor.</p><a class="btn" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20gelado." target="_blank" rel="noopener">Pedir esse</a></div>
+ <div class="it"><div class="pic"><img src="img/cookie.jpg" alt="Cookie com confeitos coloridos" width="770" height="788" loading="lazy"></div><h3>Cookie com confeitos</h3><p>Pra adoçar a tarde: assado, macio e colorido, do jeito que dá vontade de pedir dois.</p><a class="btn" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20cookie." target="_blank" rel="noopener">Pedir esse</a></div>
+ <div class="it"><div class="pic"><img src="img/waffle.jpg" alt="Waffle na tábua" width="910" height="473" loading="lazy" style="object-position:30% 50%"></div><h3>Waffle</h3><p>Pra dividir com quem você gosta, com um café do lado.</p><a class="btn" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20waffle." target="_blank" rel="noopener">Pedir esse</a></div>
+ <div class="it"><div class="pic"><img src="img/cafe-leite.jpg" alt="Café com leite com desenho na espuma" width="1200" height="1040" loading="lazy" style="object-position:55% 50%"></div><h3>Café com leite</h3><p>Pra começar o dia (ou recomeçar): espuma cremosa e desenho feito na hora.</p><a class="btn" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20leite." target="_blank" rel="noopener">Pedir esse</a></div>
+</div></div></section>
+
+<section class="duo"><div class="w"><span class="tag">Combina</span><h2>Dupla da casa</h2>
+<div class="g">
+ <figure><img src="img/cafe-cookie.jpg" alt="Café com leite ao lado de cookies" width="700" height="788" loading="lazy"><figcaption>Café com leite + cookie</figcaption></figure>
+ <figure><img src="img/waffles-mesa.jpg" alt="Waffles e cafés na mesa" width="910" height="525" loading="lazy"><figcaption>Waffle + café, a dois</figcaption></figure>
+ <figure><img src="img/gelado-gelo.jpg" alt="Gelo no café gelado" width="1190" height="797" loading="lazy"><figcaption>Gelado numa tarde quente</figcaption></figure>
+</div><p class="s">Escolha a dupla, monte o pedido aqui embaixo e a gente confirma tudo pelo WhatsApp.</p></div></section>
+
+<section class="casa"><div class="w"><div class="pic" data-entra="foto"><img src="img/balcao.jpg" alt="Balcão do Pé de Café" width="899" height="1200" loading="lazy"></div>
+<div><span class="tag">A casa</span><h2>Um cantinho pra ficar</h2>
+<p>Fica na 3ª Avenida, no Centro de Balneário Camboriú. Quem passou por aqui fala do ambiente aconchegante e do atendimento.</p>
+<ul><li>Climatizado, com música ambiente</li><li>Pet friendly, segundo clientes</li><li>3ª Avenida, 1517, Centro</li></ul></div></div></section>
+
+<section class="gal"><div class="w"><span class="tag">Galeria</span><h2>Do copo à mesa</h2>
+<div class="g">
+ <div class="pic t"><img src="img/gelado.jpg" alt="Café gelado" width="843" height="1200" loading="lazy" style="object-position:50% 85%"></div>
+ <div class="pic"><img src="img/cookie.jpg" alt="Cookie" width="770" height="788" loading="lazy" style="object-position:30% 20%"></div>
+ <div class="pic"><img src="img/waffles-mesa.jpg" alt="Waffles" width="910" height="525" loading="lazy"></div>
+ <div class="pic t"><img src="img/cafe-leite.jpg" alt="Café com leite" width="1200" height="1040" loading="lazy" style="object-position:50% 30%"></div>
+</div></div></section>
+
+<section class="dep"><div class="w"><span class="tag">No Google</span><h2>Quem deu 5 estrelas</h2>
+<blockquote data-entra="sobe">Café fofíssimo, tudo de qualidade, atendimento excelente! Um achado. Amei e voltarei mais vezes para experimentar mais opções do cardápio que está cheio de coisas deliciosas!! O ambiente muito agradável, música ambiente e climatizado. Amei.<cite>Isabele M., no Google</cite></blockquote>
+<blockquote>Pé de Café é um excelente e pequeno espaço em Balneário Camboriú aonde você vai experimentar pratos deliciosos e Cafés de excelente qualidade. Digo isso, pois o proprietário produz as comidas que são servidas trazendo padronização e qualidade com massas artesanais. Ja experimentei vários cafés e salgados e posso garantir que todos são de excelente qualidade. Os funcionários são simpáticos e prestativos preparando com carinho o que é  servido. Parabéns e continue sempre com essa qualidade!<cite>Bruno B., no Google</cite></blockquote></div></section>
+
+<section class="ped" id="pedido"><div class="w"><span class="tag">Pedido</span><h2>Monte o seu pedido</h2>
+<form data-pedido="5547997021428" data-oi="Oi, Pé de Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+  <label><input type="checkbox" value="um café gelado" checked>Café gelado</label>
+  <label><input type="checkbox" value="um cookie">Cookie</label>
+  <label><input type="checkbox" value="um waffle">Waffle</label>
+  <label><input type="checkbox" value="um café com leite">Café com leite</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Pé de Café! Vim pelo site e quero fazer um pedido.</p>
+ <a class="btn" data-btn data-envia href="https://wa.me/5547997021428" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="duv"><div class="w"><span class="tag">Dúvidas</span><h2>Antes de vir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e envie pelo WhatsApp. A conversa já abre com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, que a gente passa os valores do dia.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sábado, das 9h30 às 19h. Domingo, das 14h às 19h.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá sim: 3ª Avenida, 1517, Centro, Balneário Camboriú.</p></details>
+</div></section>
+
+<section class="hor"><div class="w"><span class="tag">Horário e endereço</span><h2>Vem tomar um café</h2>
+<ul><li><span>Segunda a sábado</span><b>9h30 às 19h</b></li><li><span>Domingo</span><b>14h às 19h</b></li></ul>
+<address>3ª Avenida, 1517, Centro<br>Balneário Camboriú, SC</address>
+<a class="btn l" data-btn href="https://wa.me/5547997021428?text=Oi%2C%20P%C3%A9%20de%20Caf%C3%A9!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Pé de Café · @pedecafebalneario · Feito com carinho</footer>
+<a class="btn fixo" id="fx" data-btn href="#pedido">Monte seu pedido</a>
+<script>var f=document.getElementById('fx');addEventListener('scroll',function(){f.classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
